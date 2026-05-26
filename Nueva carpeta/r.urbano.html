@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AgroCentro Nicaragua</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    color:#333;
+}
+
+/* HEADER */
+
+header{
+    background:#A67B5B;
+    color:white;
+    padding:10px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+header h1{
+    font-size:10px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:10px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#ffeb3b;
+}
+
+/* HERO */
+
+.hero{
+    height:80vh;
+    background:url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854') center/cover;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:5C4033;
+    padding:20px;
+}
+
+.hero h2{
+    font-size:50px;
+    margin-bottom:20px;
+    text-shadow:2px 2px 5px black;
+}
+
+.hero p{
+    font-size:22px;
+    max-width:700px;
+    text-shadow:1px 1px 3px black;
+}
+
+.hero button{
+    margin-top:25px;
+    padding:15px 30px;
+    border:none;
+    background:#2e7d32;
+    color:white;
+    font-size:18px;+++++++++++
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.hero button:hover{
+    background:#f57c00;
+}
+
+/* SECCIONES */
+
+section{
+    padding:50px 20px;
+}
+
+.titulo{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:35px;
+    color:#2e7d32;
+}
+
+/* BENEFICIOS */
+
+.beneficios{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.card{
+    background:white;
+    width:300px;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0px 0px 10px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+.card h3{
+    margin-bottom:15px;
+    color:#2e7d32;
+}
+
+/* FORMULARIO */
+
+form{
+    background:white;
+    max-width:700px;
+    margin:auto;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0px 0px 10px rgba(0,0,0,0.1);
+}
+
+form label{
+    display:block;
+    margin-top:15px;
+    font-weight:bold;
+}
+
+form input,
+form textarea,
+form select{
+    width:100%;
+    padding:12px;
+    margin-top:5px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+form button{
+    margin-top:20px;
+    width:100%;
+    padding:15px;
+    border:none;
+    background:#2e7d32;
+    color:white;
+    font-size:18px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+form button:hover{
+    background:#1b5e20;
+}
+
+/* PRODUCTOS */
+
+.buscador{
+    max-width:500px;
+    margin:0 auto 30px auto;
+}
+
+.buscador input{
+    width:100%;
+    padding:15px;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+
+.productos{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.producto{
+    background:white;
+    width:300px;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0px 0px 10px rgba(0,0,0,0.1);
+}
+
+.producto img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.producto-info{
+    padding:20px;
+}
+
+.producto-info h3{
+    color:#2e7d32;
+    margin-bottom:10px;
+}
+
+.producto-info p{
+    margin-bottom:8px;
+}
+
+.producto-info a{
+    display:inline-block;
+    margin-top:10px;
+    background:#25d366;
+    color:white;
+    padding:10px 15px;
+    border-radius:8px;
+    text-decoration:none;
+}
+
+/* FOOTER */
+
+footer{
+    background:#2e7d32;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .hero h2{
+        font-size:35px;
+    }
+
+    .hero p{
+        font-size:18px;
+    }
+
+    header{
+        flex-direction:column;
+        text-align:center;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+   <img src="img/logo.png" alt="Logo" class="logo">
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#beneficios">Beneficios</a>
+        <a href="#registro">Registrar Producto</a>
+        <a href="#productos">Productos</a>
+    </nav>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="inicio">
+
+    <h2>Conectando el campo con el mercado</h2>
+
+    <p>
+        Ayudamos a productores y emprendedores agrícolas de Nicaragua a vender
+ y distribuir sus productos mas fácilmente.
+    </p>
+
+    <button onclick="document.getElementById('registro').scrollIntoView()">
+        Registrar Producto
+    </button>
+
+</section>
+
+<!-- BENEFICIOS -->
+
+<section id="beneficios">
+
+    <h2 class="titulo">¿Qué ofrecemos?</h2>
+
+    <div class="beneficios">
+
+        <div class="card">
+            <h3>Productores</h3>
+            <p>
+                Registra y promociona tus productos agrícolas
+                en una plataforma moderna.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Compradores</h3>
+            <p>
+                Encuentra productos frescos y productores
+                confiables rápidamente.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Distribución</h3>
+            <p>
+                Centralizamos información agrícola para facilitar
+                la comercialización en Nicaragua.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- REGISTRO -->
+
+<section id="registro">
+
+    <h2 class="titulo">Registrar Producto</h2>
+
+    <form>
+
+        <label>Nombre del producto</label>
+        <input type="text" placeholder="Ej: Tomates">
+
+        <label>Categoría</label>
+        <select>
+            <option>Vegetales</option>
+            <option>Frutas</option>
+            <option>Granos Básicos</option>
+            <option>Lácteos</option>
+            <option>Otros</option>
+        </select>
+
+        <label>Precio</label>
+        <input type="number" placeholder="Ej: 150">
+
+        <label>Cantidad disponible</label>
+        <input type="number" placeholder="Ej: 50">
+
+        <label>Departamento / Municipio</label>
+        <input type="text" placeholder="Ej: Managua">
+
+        <label>Número de contacto</label>
+        <input type="text" placeholder="Ej: 8888-8888">
+
+        <label>Descripción</label>
+        <textarea rows="5" placeholder="Describe tu producto"></textarea>
+
+        <button type="submit">
+            Publicar Producto
+        </button>
+
+    </form>
+
+</section>
+
+<!-- PRODUCTOS -->
+
+<section id="productos">
+
+    <h2 class="titulo">Productos Disponibles</h2>
+
+    <div class="buscador">
+        <input type="text" placeholder="Buscar productos...">
+    </div>
+
+    <div class="productos">
+
+        <!-- PRODUCTO 1 -->
+
+        <div class="producto">
+
+            <img src="img/tomate.jpg" alt="Tomates">
+
+            <div class="producto-info">
+
+                <h3>Tomates Frescos</h3>
+
+                <p><strong>Precio:</strong> C$ 120</p>
+
+                <p><strong>Ubicación:</strong> Estelí</p>
+
+                <p>
+                    Producto fresco listo para distribución.
+                </p>
+
+                <a href="https://wa.me/50588888888">
+                    Contactar
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- PRODUCTO 2 -->
+
+        <div class="producto">
+
+             <img src="img/maiz.jpg" alt="Maíz">
+
+            <div class="producto-info">
+
+                <h3>Maíz</h3>
+
+                <p><strong>Precio:</strong> C$ 90</p>
+
+                <p><strong>Ubicación:</strong> León</p>
+
+                <p>
+                    Maíz de excelente calidad para venta.
+                </p>
+
+                <a href="https://wa.me/50577777777">
+                    Contactar
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- PRODUCTO 3 -->
+
+        <div class="producto">
+
+            <img src="img/frijoles.jpg" alt="Frijoles">
+
+            <div class="producto-info">
+
+                <h3>Frijoles Rojos</h3>
+
+                <p><strong>Precio:</strong> C$ 160</p>
+
+                <p><strong>Ubicación:</strong> Matagalpa</p>
+
+                <p>
+                    Frijoles recién cosechados.
+                </p>
+
+                <a href="https://wa.me/50566666666">
+                    Contactar
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        © 2026 Punto Rural Urbano Nicaragua | Plataforma para emprendedores agrícolas
+    </p>
+
+</footer>
+
+</body>
+</html>
